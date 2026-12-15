@@ -1,34 +1,27 @@
-# Hey, I'm Ahil 👋
+Hello! I am Ahil 👋
+Making applications I will actually use myself.
+I'm a solo app developer, building applications around topics I am passionate about, using AI-assisted application development.
 
-### Building apps I actually want to use.
+🚀 My Projects
+🥊 Daily Punch
+Habit tracking application with a punch in mechanism to track your consistency. Punch in, make streaks, keep a track of your progress through a calendar.
 
-I'm an independent app creator who enjoys turning ideas into useful applications. I build personal tools around things I care about, using AI-assisted development to bring those ideas to life.
+Download Daily Punch
 
-## 🚀 My Projects
+✨ ASTRA
+Personal app store where I can discover, install and update all my applications.
 
-### 🥊 Daily Punch
-A simple, no-nonsense habit tracker. Punch in, track your consistency, build streaks, and see your progress on a calendar.
+Download ASTRA
 
-[Get Daily Punch](https://github.com/Ahilisokay/Daily-Punch/releases)
+💬 Relay
+Private messaging app concept, inspired by clean look of modern messaging platforms and focusing on encrypted communication.
 
-### ✨ ASTRA
-My personal app store. A central place to discover, download, and update the apps I build.
+Download Relay
 
-[Get ASTRA](https://github.com/Ahilisokay/ASTRA/releases)
+🛠️ How I Develop
+AI-assisted application development. My focus is always the product, the experience, and solving real-life problems.
 
-### 💬 Relay
-A private messaging app project, inspired by the simplicity of modern messaging platforms, with a focus on encrypted communication.
+🌱 What's Next?
+Many more ideas to try and many more applications I will be building.
 
-[Get Relay](https://github.com/Ahilisokay/Relay/releases)
-
-## 🛠️ How I Build
-
-I use AI-assisted development to turn ideas into working apps. My focus is on the product, the experience, and solving problems I encounter in everyday life.
-
-## 🌱 What's Next?
-
-More ideas, more experiments, and more apps built for real everyday use.
-
----
-
-*Made with curiosity, built with AI, and driven by ideas.*
+Brought to life by curiosity, powered by AI and fueled by ideas.
