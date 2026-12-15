@@ -16,11 +16,6 @@ A personal app store where I can discover, install, and update all my applicatio
 
 [Get ASTRA](https://github.com/Ahilisokay/ASTRA/releases/latest)
 
-### 💬 Relay
-A private messaging app concept, inspired by the clean look of modern messaging platforms and focused on encrypted communication.
-
-[Get Relay](https://github.com/Ahilisokay/Relay/releases/latest)
-
 ## 🛠️ How I Develop
 I use AI-assisted application development. My focus is always the product, the experience, and solving real-life problems.
 
