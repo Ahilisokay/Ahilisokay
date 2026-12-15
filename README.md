@@ -1,27 +1,32 @@
-Hello! I am Ahil 👋
-Making applications I will actually use myself.
+# Hello! I am Ahil 👋
+
+### Making applications I will actually use myself.
+
 I'm a solo app developer, building applications around topics I am passionate about, using AI-assisted application development.
 
-🚀 My Projects
-🥊 Daily Punch
-Habit tracking application with a punch in mechanism to track your consistency. Punch in, make streaks, keep a track of your progress through a calendar.
+## 🚀 My Projects
 
-Download Daily Punch
+### 🥊 Daily Punch
+A habit-tracking application with a punch-in mechanism to track your consistency. Punch in, build streaks, and keep track of your progress through a calendar.
 
-✨ ASTRA
-Personal app store where I can discover, install and update all my applications.
+[Get Daily Punch](https://github.com/Ahilisokay/Daily-Punch/releases/latest)
 
-Download ASTRA
+### ✨ ASTRA
+A personal app store where I can discover, install, and update all my applications.
 
-💬 Relay
-Private messaging app concept, inspired by clean look of modern messaging platforms and focusing on encrypted communication.
+[Get ASTRA](https://github.com/Ahilisokay/ASTRA/releases/latest)
 
-Download Relay
+### 💬 Relay
+A private messaging app concept, inspired by the clean look of modern messaging platforms and focused on encrypted communication.
 
-🛠️ How I Develop
-AI-assisted application development. My focus is always the product, the experience, and solving real-life problems.
+[Get Relay](https://github.com/Ahilisokay/Relay/releases/latest)
 
-🌱 What's Next?
-Many more ideas to try and many more applications I will be building.
+## 🛠️ How I Develop
+I use AI-assisted application development. My focus is always the product, the experience, and solving real-life problems.
 
-Brought to life by curiosity, powered by AI and fueled by ideas.
+## 🌱 What's Next?
+Many more ideas to try and many more applications to build.
+
+---
+
+*Brought to life by curiosity, powered by AI, and fueled by ideas.*
